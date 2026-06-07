@@ -6,14 +6,21 @@
   <folder name="Technology &amp; Physical" id="id-df96deef1ed84d56bcdf64e54a6cc6f6" type="technology"/>
   <folder name="Motivation" id="id-5c72e7e0bb024ad08f5732c70d131b24" type="motivation">
     <element xsi:type="archimate:Goal" name="Get this damn thing to work!" id="id-cded8adedfc44cab80e45fc74b4f0a12"/>
+    <element xsi:type="archimate:Outcome" name="Seems to work now!" id="id-1c389345ecf545e6a137775552420528"/>
   </folder>
   <folder name="Implementation &amp; Migration" id="id-624056f307d24d2fa0f25ad004601780" type="implementation_migration"/>
   <folder name="Other" id="id-5b5147e8fe5f4219bc872d576787a498" type="other"/>
-  <folder name="Relations" id="id-570ed83c8bb54025973a100a569d5cd4" type="relations"/>
+  <folder name="Relations" id="id-570ed83c8bb54025973a100a569d5cd4" type="relations">
+    <element xsi:type="archimate:RealizationRelationship" id="id-9529a80bc0524a848bfc6f110742b553" source="id-1c389345ecf545e6a137775552420528" target="id-cded8adedfc44cab80e45fc74b4f0a12"/>
+  </folder>
   <folder name="Views" id="id-863152f52758467296fd9a24b45990de" type="diagrams">
     <element xsi:type="archimate:ArchimateDiagramModel" name="Default View" id="id-61603fde32e644aa8dd617e27635fbad">
-      <child xsi:type="archimate:DiagramObject" id="id-2d8fc3bcd42f46fb8d2d1326b172afd7" archimateElement="id-cded8adedfc44cab80e45fc74b4f0a12">
+      <child xsi:type="archimate:DiagramObject" id="id-2d8fc3bcd42f46fb8d2d1326b172afd7" targetConnections="id-0bcecaaaf9b84d34a12c5e4d24e37d90" archimateElement="id-cded8adedfc44cab80e45fc74b4f0a12">
         <bounds x="567" y="496" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-e88f2cbe55a24d6a918dbb4305708a18" archimateElement="id-1c389345ecf545e6a137775552420528">
+        <bounds x="768" y="496" width="120" height="55"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-0bcecaaaf9b84d34a12c5e4d24e37d90" source="id-e88f2cbe55a24d6a918dbb4305708a18" target="id-2d8fc3bcd42f46fb8d2d1326b172afd7" archimateRelationship="id-9529a80bc0524a848bfc6f110742b553"/>
       </child>
     </element>
   </folder>
