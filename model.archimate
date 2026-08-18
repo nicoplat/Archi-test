@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="(new model)" id="id-8e9cae7e511f4e0ba4c3e6143406650b" version="5.0.0">
   <folder name="Strategy" id="id-e108e4b1a01b4a65a5dc65763c1a12fd" type="strategy"/>
-  <folder name="Business" id="id-eb68d2a4f26b4659a810ce1ae4159b7e" type="business"/>
+  <folder name="Business" id="id-eb68d2a4f26b4659a810ce1ae4159b7e" type="business">
+    <element xsi:type="archimate:BusinessService" name="toegevoegd op 18-8" id="id-2739d54257cb4553b70a27722ce37462"/>
+  </folder>
   <folder name="Application" id="id-75983a3325b14495bc4e3e3e9117b098" type="application"/>
   <folder name="Technology &amp; Physical" id="id-df96deef1ed84d56bcdf64e54a6cc6f6" type="technology"/>
   <folder name="Motivation" id="id-5c72e7e0bb024ad08f5732c70d131b24" type="motivation">
@@ -21,6 +23,9 @@
       <child xsi:type="archimate:DiagramObject" id="id-e88f2cbe55a24d6a918dbb4305708a18" archimateElement="id-1c389345ecf545e6a137775552420528">
         <bounds x="768" y="496" width="120" height="55"/>
         <sourceConnection xsi:type="archimate:Connection" id="id-0bcecaaaf9b84d34a12c5e4d24e37d90" source="id-e88f2cbe55a24d6a918dbb4305708a18" target="id-2d8fc3bcd42f46fb8d2d1326b172afd7" archimateRelationship="id-9529a80bc0524a848bfc6f110742b553"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-59bc04ce78174fd8a610217a8d8588cd" archimateElement="id-2739d54257cb4553b70a27722ce37462">
+        <bounds x="508" y="315" width="120" height="55"/>
       </child>
     </element>
   </folder>
