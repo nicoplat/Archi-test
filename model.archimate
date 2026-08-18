@@ -3,6 +3,7 @@
   <folder name="Strategy" id="id-e108e4b1a01b4a65a5dc65763c1a12fd" type="strategy"/>
   <folder name="Business" id="id-eb68d2a4f26b4659a810ce1ae4159b7e" type="business">
     <element xsi:type="archimate:BusinessService" name="toegevoegd op 18-8" id="id-2739d54257cb4553b70a27722ce37462"/>
+    <element xsi:type="archimate:BusinessCollaboration" name="Together" id="id-0b4267aebb5d4312b224145ac5a6b7b3"/>
   </folder>
   <folder name="Application" id="id-75983a3325b14495bc4e3e3e9117b098" type="application"/>
   <folder name="Technology &amp; Physical" id="id-df96deef1ed84d56bcdf64e54a6cc6f6" type="technology"/>
@@ -26,6 +27,9 @@
       </child>
       <child xsi:type="archimate:DiagramObject" id="id-59bc04ce78174fd8a610217a8d8588cd" archimateElement="id-2739d54257cb4553b70a27722ce37462">
         <bounds x="508" y="315" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-a60f8121839542628e63712379d99ab8" archimateElement="id-0b4267aebb5d4312b224145ac5a6b7b3">
+        <bounds x="423" y="156" width="120" height="55"/>
       </child>
     </element>
   </folder>
